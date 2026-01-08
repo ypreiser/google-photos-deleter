@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Google Photos Bulk Deleter",
+  "version": "1.0.0",
+  "description": "Select and delete Google Photos taken after a specific date to save storage space",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://photos.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://photos.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

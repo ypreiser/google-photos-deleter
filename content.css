@@ -1,0 +1,43 @@
+/* Content styles for Google Photos Deleter */
+/* Styles injected into Google Photos page */
+
+.gpd-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #323232;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 10000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: gpd-slide-in 0.3s ease;
+}
+
+@keyframes gpd-slide-in {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.gpd-highlight {
+  outline: 3px solid #4285f4 !important;
+  outline-offset: 2px;
+}
+
+.gpd-selected {
+  outline: 3px solid #34a853 !important;
+  outline-offset: 2px;
+}
+
+.gpd-skipped {
+  outline: 3px solid #ea4335 !important;
+  outline-offset: 2px;
+  opacity: 0.5;
+}
